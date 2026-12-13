@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,100:FF4C60&height=190&section=header&text=ARNOLD%20SEMASE&fontSize=52&fontColor=F5F1EA&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%94%20Crafting%20Modern%20Web%20Systems&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=FF4C60&center=true&vCenter=true&width=620&lines=const+developer+%3D+%27Arnold+Semase%27%3B;role%3A+Full-Stack+Engineer+%E2%80%94+Python+%2B+JavaScript;building+smart+solutions+that+simplify+business." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=FF4C60&center=true&vCenter=true&width=620&lines=const+developer+%3D+%27Arnold+Semase%27%3B;role%3A+Full-Stack+Engineer+%E2%80%94+Android+%2B+Node.js;building+smart+solutions+that+simplify+business." alt="typing" />
 
 <br/>
 
